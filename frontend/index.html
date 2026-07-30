@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CloudDesk Support Assistant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="chat-wrapper">
+    <div class="chat-header">
+      <div class="avatar">CD</div>
+      <div>
+        <div class="title">CloudDesk Support Assistant</div>
+        <div class="subtitle">Ask me anything about CloudDesk — RAG demo powered by Azure OpenAI + Azure AI Search</div>
+      </div>
+    </div>
+
+    <div class="chat-messages" id="chat-messages">
+      <div class="message bot">
+        Hi! I'm the CloudDesk Support Assistant. Try asking me something like
+        <em>"How much does the Pro plan cost?"</em> or
+        <em>"What happens to a card if I delete it?"</em>
+      </div>
+    </div>
+
+    <form class="chat-input-row" id="chat-form">
+      <input
+        type="text"
+        id="chat-input"
+        placeholder="Type your question..."
+        autocomplete="off"
+      />
+      <button type="submit" id="send-btn">Send</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
